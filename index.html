@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Doomsday Countdown</title>
+		<meta name="description" content="The final 100 days. Watch the mask forge itself, one day at a time." />
+		<meta name="theme-color" content="#050806" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;500&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/src/style.css" />
+	</head>
+	<body>
+		<canvas id="scene" aria-hidden="true"></canvas>
+
+		<main class="overlay">
+			<header class="top">
+				<p class="eyebrow">The final 100 days</p>
+			</header>
+
+			<section class="center" aria-live="polite">
+				<h1 class="title">Doomsday</h1>
+				<div class="countdown" id="countdown">
+					<div class="unit"><span id="d">--</span><small>days</small></div>
+					<div class="sep">:</div>
+					<div class="unit"><span id="h">--</span><small>hrs</small></div>
+					<div class="sep">:</div>
+					<div class="unit"><span id="m">--</span><small>min</small></div>
+					<div class="sep">:</div>
+					<div class="unit"><span id="s">--</span><small>sec</small></div>
+				</div>
+				<p class="arrived" id="arrived" hidden>Doomsday has arrived.</p>
+				<p class="date">December 18, 2026</p>
+			</section>
+
+			<footer class="bottom">
+				<div class="forge">
+					<div class="forge-label">
+						<span>Mask forged</span>
+						<span id="pct">0%</span>
+					</div>
+					<div class="forge-bar"><div class="forge-fill" id="fill"></div></div>
+				</div>
+				<button class="share" id="share" type="button">Share</button>
+				<nav class="explore" aria-label="Explore">
+					<a class="share" href="./timeline.html">Timeline</a>
+					<a class="share" href="./multiverse.html">Multiverse</a>
+					<a class="share" href="./throne.html">Throne room</a>
+					<a class="share" href="./incursion.html">Play Incursion</a>
+				</nav>
+				<p class="disclaimer">Unofficial fan project. Not affiliated with Marvel Studios or Disney.</p>
+			</footer>
+		</main>
+
+		<script type="module" src="/src/main.js"></script>
+	</body>
+</html>

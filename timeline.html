@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Road to Doomsday</title>
+		<meta name="description" content="Every story, in the order it happened — scroll the timeline until it converges on Doomsday." />
+		<meta name="theme-color" content="#0d0a07" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;500&family=Inter:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/src/timeline/style.css" />
+	</head>
+	<body data-era="origin">
+		<div class="progress" aria-hidden="true"><div class="progress-fill" id="progress"></div></div>
+
+		<header class="hero">
+			<p class="eyebrow">Every story, in the order it happened</p>
+			<h1>The Road to<br /><span>Doomsday</span></h1>
+			<p class="hint">Scroll to travel through time</p>
+			<div class="scroll-cue" aria-hidden="true"></div>
+		</header>
+
+		<main class="timeline" id="timeline">
+			<svg class="spine" id="spine" aria-hidden="true"></svg>
+			<!-- Entries rendered by main.js -->
+		</main>
+
+		<section class="finale" id="finale" data-era="convergence">
+			<div class="finale-node" aria-hidden="true"><span></span></div>
+			<p class="eyebrow">Convergence</p>
+			<h2 id="finale-title"></h2>
+			<p class="finale-blurb" id="finale-blurb"></p>
+			<p class="finale-count" id="finale-count"></p>
+			<a class="cta" href="./">Enter the countdown</a>
+			<a class="cta" href="./multiverse.html">Explore the multiverse</a>
+			<p class="disclaimer">Unofficial fan project. Not affiliated with Marvel Studios or Disney. In-universe dates are approximate.</p>
+		</section>
+
+		<script type="module" src="/src/timeline/main.js"></script>
+	</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Throne Room</title>
+		<meta name="description" content="Walk into the throne room of Latveria and uncover the story behind every object." />
+		<meta name="theme-color" content="#050806" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;500&family=Inter:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/src/throne/style.css" />
+	</head>
+	<body>
+		<canvas id="scene" aria-hidden="true"></canvas>
+
+		<header class="head">
+			<a class="back" href="./">← Countdown</a>
+			<p class="eyebrow">Castle Doom · Latveria</p>
+			<h1>The Throne Room</h1>
+			<p class="hint" id="hint">Click anything that glows · <span id="found">0</span> / 7 discovered</p>
+		</header>
+
+		<div class="tip" id="tip" hidden></div>
+
+		<aside class="card" id="card" hidden aria-live="polite">
+			<p class="kicker" id="kicker"></p>
+			<h2 id="title"></h2>
+			<p class="text" id="text"></p>
+			<div class="nav">
+				<button type="button" id="prev" aria-label="Previous object">←</button>
+				<button type="button" id="overview">Step back</button>
+				<button type="button" id="next" aria-label="Next object">→</button>
+			</div>
+		</aside>
+
+		<p class="disclaimer">Unofficial fan project. Lore from the comics. Not affiliated with Marvel Studios or Disney.</p>
+
+		<script type="module" src="/src/throne/main.js"></script>
+	</body>
+</html>

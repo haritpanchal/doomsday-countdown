@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Multiverse Map</title>
+		<meta name="description" content="Every universe that has bled into the main timeline, and who crossed over — all heading for Doomsday." />
+		<meta name="theme-color" content="#07060c" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;500&family=Inter:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/src/multiverse/style.css" />
+	</head>
+	<body>
+		<svg id="graph" role="img" aria-label="Map of universes and the characters who crossed between them"></svg>
+
+		<header class="head">
+			<a class="back" href="./">← Countdown</a>
+			<p class="eyebrow">Incursion map</p>
+			<h1>The Multiverse</h1>
+			<p class="hint">Drag to rearrange · tap a universe or character</p>
+			<a class="play" href="./incursion.html">Play: Incursion →</a>
+		</header>
+
+		<ul class="legend" aria-label="Legend">
+			<li><i class="l-home"></i>Home universe</li>
+			<li><i class="l-visit"></i>Crossed into</li>
+			<li><i class="l-expected"></i>Heading to Doomsday</li>
+		</ul>
+
+		<aside class="panel" id="panel" hidden>
+			<button class="close" id="close" type="button" aria-label="Close">×</button>
+			<p class="panel-sub" id="panel-sub"></p>
+			<h2 id="panel-title"></h2>
+			<p class="panel-desc" id="panel-desc"></p>
+			<ul class="panel-list" id="panel-list"></ul>
+		</aside>
+
+		<p class="disclaimer">Unofficial fan project. Not affiliated with Marvel Studios or Disney.</p>
+
+		<script type="module" src="/src/multiverse/main.js"></script>
+	</body>
+</html>

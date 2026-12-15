@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+		<title>Incursion</title>
+		<meta name="description" content="Defend the Sacred Timeline from incursions until Doomsday — or play as Doom and forge Battleworld." />
+		<meta name="theme-color" content="#07060c" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@300;500;700&family=Inter:wght@400;600&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/src/incursion/style.css" />
+	</head>
+	<body data-mode="tva">
+		<canvas id="game" aria-label="Incursion game board"></canvas>
+
+		<!-- HUD -->
+		<header class="hud" id="hud" hidden>
+			<div class="hud-left">
+				<p class="mode" id="hud-mode"></p>
+				<div class="bar"><span>Timeline</span><div class="track"><div class="fill integrity" id="integrity"></div></div></div>
+				<div class="bar"><span id="energy-label">Energy</span><div class="track"><div class="fill energy" id="energy"></div></div></div>
+			</div>
+			<div class="hud-center">
+				<p class="clock-label" id="clock-label">Doomsday in</p>
+				<p class="clock" id="clock">2:30</p>
+			</div>
+			<div class="hud-right">
+				<p><span id="alive">0</span> universes alive</p>
+				<p><span id="destroyed">0</span> / <span id="destroy-goal">20</span> destroyed</p>
+				<p class="score">Score <span id="score">0</span></p>
+			</div>
+		</header>
+
+		<ul class="log" id="log" aria-live="polite"></ul>
+
+		<nav class="abilities" id="abilities" hidden>
+			<div class="hint-row" id="hint-row"></div>
+			<button type="button" id="special"></button>
+			<button type="button" id="pause" aria-label="Pause">II</button>
+		</nav>
+
+		<!-- Start screen -->
+		<section class="screen" id="start">
+			<a class="back" href="./multiverse.html">← Multiverse map</a>
+			<p class="eyebrow">A Doomsday side story</p>
+			<h1>Incursion</h1>
+			<p class="lead">Universes branch off the Sacred Timeline. When two collide, both die. Choose a side.</p>
+			<div class="choices">
+				<button class="choice tva" type="button" data-pick="tva">
+					<span class="tag">Defend</span>
+					<strong>The TVA</strong>
+					<span class="desc">Hold the Sacred Timeline together until Doomsday. Doom will sabotage you.</span>
+					<ul>
+						<li><b>Click a branch</b> to prune it</li>
+						<li><b>Click an incursion</b> to push the universes apart</li>
+						<li><b>Space</b> slows time</li>
+					</ul>
+				</button>
+				<button class="choice doom" type="button" data-pick="doom">
+					<span class="tag">Conquer</span>
+					<strong>Doctor Doom</strong>
+					<span class="desc">Cause enough incursions to forge Battleworld before the TVA stops you.</span>
+					<ul>
+						<li><b>Click a branch</b> to seize it — it hunts other universes</li>
+						<li><b>Click an incursion</b> to speed it up</li>
+						<li><b>Space</b> splinters the timeline</li>
+					</ul>
+				</button>
+			</div>
+			<p class="best" id="best"></p>
+		</section>
+
+		<!-- End screen -->
+		<section class="screen" id="end" hidden>
+			<p class="eyebrow" id="end-kicker"></p>
+			<h1 id="end-title"></h1>
+			<p class="lead" id="end-text"></p>
+			<dl class="stats" id="end-stats"></dl>
+			<div class="end-actions">
+				<button class="btn" type="button" id="again">Play again</button>
+				<button class="btn ghost" type="button" id="switch">Switch sides</button>
+			</div>
+		</section>
+
+		<!-- Pause -->
+		<section class="screen" id="paused" hidden>
+			<h1>Paused</h1>
+			<div class="end-actions">
+				<button class="btn" type="button" id="resume">Resume</button>
+				<button class="btn ghost" type="button" id="quit">Quit</button>
+			</div>
+		</section>
+
+		<p class="disclaimer">Unofficial fan project. Not affiliated with Marvel Studios or Disney.</p>
+
+		<script type="module" src="/src/incursion/main.js"></script>
+	</body>
+</html>
