@@ -2,6 +2,8 @@
 
 An unofficial fan site counting down to *Avengers: Doomsday* (December 18, 2026).
 
+**Live site: https://doomsday-countdown-ecru.vercel.app/**
+
 ## Pages
 
 - **Countdown** (`/`): a particle mask that forges itself over the final 100 days. Add `?p=0.5` to preview any stage.
